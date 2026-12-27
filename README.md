@@ -1,97 +1,95 @@
-<!--
-  GitHub profile README for @affaanshk
-  Visual identity: emerald / charcoal / white
--->
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/emerald-network.svg" width="100%" alt="Emerald network engineering banner" />
+  <img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/emerald-network.svg" width="100%" alt="Emerald network banner"/>
+  <h1>Affaan Shaikh</h1>
+  <h3>Software Engineering · Backend & Cloud · Applied AI/ML</h3>
+  <p>Designing dependable software systems and intelligent applications.</p>
+  <a href="https://www.linkedin.com/in/affaan-shk"><img src="https://img.shields.io/badge/LINKEDIN-0B1715?style=for-the-badge&logo=linkedin&logoColor=54E6B4"/></a>
+  <a href="mailto:affaanshaikh6@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1715?style=for-the-badge&logo=gmail&logoColor=54E6B4"/></a>
+  <a href="https://github.com/affaanshk"><img src="https://img.shields.io/badge/GITHUB-0B1715?style=for-the-badge&logo=github&logoColor=54E6B4"/></a>
 </div>
 
-<h1 align="center">Hi, I'm Affaan Shaikh</h1>
-
-<p align="center">
-  <strong>Backend Engineering · Cloud Systems · Applied AI/ML</strong>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/affaan-shk">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:affaanshaikh6@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/affaanshk">GitHub</a>
-</p>
-
 ---
 
-## About
+## ◈ About
 
-I'm a final-year B.Tech Information Technology student interested in designing reliable software systems and building practical AI-powered applications.
+I'm a final-year **B.Tech Information Technology** student at Bharati Vidyapeeth, with a completed minor in **Artificial Intelligence & Data Science**.
 
-My work sits at the intersection of **backend engineering, cloud infrastructure, and applied machine learning**. I enjoy understanding systems from the fundamentals — from API and data-layer design to asynchronous workflows and model integration.
+My focus is backend and full-stack engineering, cloud-oriented application design, and applied machine learning. I enjoy understanding systems beneath the surface: API boundaries, persistence, asynchronous processing, infrastructure, and model behaviour.
 
 - Building backend services and full-stack applications.
-- Exploring cloud-native patterns, event-driven processing, and infrastructure automation.
-- Applying computer vision and NLP to practical research and product problems.
+- Exploring distributed workflows, cloud infrastructure and automation.
+- Applying computer vision and NLP to research and practical problems.
 
-## Technical toolkit
+## ◈ Tech stack
 
-**Languages**
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-emerald?style=flat-square&logo=python&logoColor=white&color=087F5B)
-![Java](https://img.shields.io/badge/Java-emerald?style=flat-square&logo=openjdk&logoColor=white&color=087F5B)
-![JavaScript](https://img.shields.io/badge/JavaScript-emerald?style=flat-square&logo=javascript&logoColor=white&color=087F5B)
-![TypeScript](https://img.shields.io/badge/TypeScript-emerald?style=flat-square&logo=typescript&logoColor=white&color=087F5B)
-![SQL](https://img.shields.io/badge/SQL-emerald?style=flat-square&logo=postgresql&logoColor=white&color=087F5B)
+**LANGUAGES**
 
-**Backend, data & cloud**
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,cpp,c&theme=dark" alt="Programming languages"/>
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-emerald?style=flat-square&logo=springboot&logoColor=white&color=087F5B)
-![FastAPI](https://img.shields.io/badge/FastAPI-emerald?style=flat-square&logo=fastapi&logoColor=white&color=087F5B)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-emerald?style=flat-square&logo=postgresql&logoColor=white&color=087F5B)
-![AWS](https://img.shields.io/badge/AWS-emerald?style=flat-square&logo=amazonaws&logoColor=white&color=087F5B)
-![Docker](https://img.shields.io/badge/Docker-emerald?style=flat-square&logo=docker&logoColor=white&color=087F5B)
-![Terraform](https://img.shields.io/badge/Terraform-emerald?style=flat-square&logo=terraform&logoColor=white&color=087F5B)
-![Redis](https://img.shields.io/badge/Redis-emerald?style=flat-square&logo=redis&logoColor=white&color=087F5B)
+**BACKEND · DATA · CLOUD**
 
-**AI / ML**
+<img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,redis,aws,docker,terraform,linux,git&theme=dark" alt="Backend and cloud technologies"/>
 
-![PyTorch](https://img.shields.io/badge/PyTorch-emerald?style=flat-square&logo=pytorch&logoColor=white&color=087F5B)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-emerald?style=flat-square&logo=tensorflow&logoColor=white&color=087F5B)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-emerald?style=flat-square&logo=scikitlearn&logoColor=white&color=087F5B)
-![OpenCV](https://img.shields.io/badge/OpenCV-emerald?style=flat-square&logo=opencv&logoColor=white&color=087F5B)
+**AI · ML · COMPUTER VISION**
 
-## Selected projects
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" alt="AI and machine learning technologies"/>
 
-### [TalentMatch Cloud](https://github.com/affaanshk/talentmatch-cloud)
-**NLP · FastAPI · PostgreSQL · AWS-compatible event-driven workflows**
+**FRONTEND · TOOLING**
 
-A resume–job matching platform combining TF-IDF and Sentence Transformer similarity, skill extraction, and asynchronous processing with queue-backed workers. Includes Docker and Terraform infrastructure definitions. The AWS workflow has been exercised locally using AWS-compatible emulation; the Terraform AWS stack is not represented as a production deployment.
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,vscode,idea,postman&theme=dark" alt="Frontend and developer tools"/>
 
-### [FACIFY — Architecture Showcase](https://github.com/affaanshk/facify-architecture)
-**Computer Vision · Backend Systems · AWS**
+</div>
 
-A public, documentation-focused showcase of a multi-tenant institutional attendance platform using facial recognition. The repository presents conceptual architecture and workflow documentation, not the application's source code or biometric data. The project was tested across two institutional environments, involving 627+ students.
+## ◈ Featured engineering
 
-### [BCR Research](https://github.com/affaanshk/BCR-Research)
-**Medical Imaging · Deep Learning · Vision Transformers**
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/affaanshk/talentmatch-cloud"><img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/talentmatch-card.svg" width="100%" alt="TalentMatch Cloud"/></a>
+<h3><a href="https://github.com/affaanshk/talentmatch-cloud">01 / TalentMatch Cloud</a></h3>
+<p>Hybrid resume–job matching using TF-IDF and Sentence Transformers, skill analysis, asynchronous workers and cloud-integrated workflows.</p>
+<sub>Python · FastAPI · React · PostgreSQL · SQS · Docker · Terraform</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/affaanshk/facify-architecture"><img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/facify-card.svg" width="100%" alt="FACIFY"/></a>
+<h3><a href="https://github.com/affaanshk/facify-architecture">02 / FACIFY</a></h3>
+<p>Multi-tenant institutional attendance platform using facial recognition. Public repository is an architecture showcase, not application source or biometric data.</p>
+<sub>Computer Vision · FastAPI · PostgreSQL · Redis · AWS</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/affaanshk/SocialMediaPlatform-SpringBoot"><img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/social-platform-card.svg" width="100%" alt="Social Media Platform"/></a>
+<h3><a href="https://github.com/affaanshk/SocialMediaPlatform-SpringBoot">03 / Social Media Platform</a></h3>
+<p>Earlier full-stack academic prototype with a Spring Boot backend and Next.js frontend. Preserved publicly as a project record; security and implementation review/rebuild are planned.</p>
+<sub>Java · Spring Boot · MySQL · Next.js · TypeScript</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/affaanshk/BCR-Research"><img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/bcr-card.svg" width="100%" alt="BCR Research"/></a>
+<h3><a href="https://github.com/affaanshk/BCR-Research">04 / BCR Research</a></h3>
+<p>Medical-imaging research portfolio spanning mammography preprocessing, U-Net/ResNet18 pectoral segmentation and experimental ViT-based classification.</p>
+<sub>Python · PyTorch · OpenCV · U-Net · Vision Transformers</sub>
+</td>
+</tr>
+</table>
 
-A research portfolio covering mammography preprocessing, U-Net/ResNet18-based pectoral muscle segmentation, and experimental Vision Transformer-based breast cancer classification.
+## ◈ GitHub analytics
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=affaanshk&show_icons=true&hide_border=true&bg_color=071714&title_color=55E6B5&icon_color=55E6B5&text_color=D8F5EA&ring_color=55E6B5&rank_icon=github" alt="GitHub statistics"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=affaanshk&layout=donut-vertical&hide_border=true&bg_color=071714&title_color=55E6B5&text_color=D8F5EA&langs_count=7" alt="Most used languages"/>
+</div>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=affaanshk&bg_color=071714&color=55E6B5&line=27C99A&point=E8FFF6&area=true&area_color=123D31&hide_border=true&custom_title=Contribution%20Activity" width="98%" alt="GitHub contribution activity"/>
+</div>
+<details>
+<summary><b>More GitHub details</b></summary>
+<br/>
+<div align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=affaanshk&theme=github_dark" width="98%" alt="GitHub contribution summary"/></div>
+</details>
 
 ---
 
-## GitHub at a glance
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=affaanshk&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2ECC9A&icon_color=2ECC9A&text_color=E6EDF3&rank_icon=github" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=affaanshk&layout=compact&hide_border=true&bg_color=0D1117&title_color=2ECC9A&text_color=E6EDF3&langs_count=6" alt="Most used programming languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=affaanshk&bg_color=0D1117&color=2ECC9A&line=2ECC9A&point=E6EDF3&area=true&hide_border=true" width="98%" alt="GitHub contribution activity graph" />
-</p>
-
----
-
-<p align="center">
-  <em>Interested in building dependable software systems and intelligent applications.</em>
-</p>
+<div align="center"><sub>Curious by default. Engineering with intent. Building systems that matter.</sub></div>
