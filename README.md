@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/AffaanGithub_Banner.png" width="100%" alt="Emerald engineering network banner"/>
+  <img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/AffaanGithub_Banner.png?v=81e1677822" width="100%" alt="Emerald engineering network banner"/>
 
   <p>
     <img src="https://img.shields.io/badge/B.Tech-IT-0B1715?style=flat-square&labelColor=0B1715&color=54E6B4" alt="B.Tech IT"/>
@@ -63,13 +63,13 @@ Icons provide quick visual recognition; the labels underneath make every technol
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/affaanshk/talentmatch-cloud"><img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/TalentMatch_Thumbnail.png" width="100%" alt="TalentMatch Cloud project illustration"/></a>
+<a href="https://github.com/affaanshk/talentmatch-cloud"><img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/TalentMatch_Thumbnail.png?v=912fd57a8a" width="100%" alt="TalentMatch Cloud project illustration"/></a>
 <h3><a href="https://github.com/affaanshk/talentmatch-cloud">01 / TalentMatch Cloud</a></h3>
 <p>Resume–job matching platform combining TF-IDF and Sentence Transformers, skill extraction, asynchronous processing and cloud infrastructure.</p>
 <sub>Python · FastAPI · PostgreSQL · AWS SQS · Docker · Terraform</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/affaanshk/facify-architecture"><img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/FACIFY_Thumnail.png" width="100%" alt="FACIFY project illustration"/></a>
+<a href="https://github.com/affaanshk/facify-architecture"><img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/FACIFY_Thumnail.png?v=99869dce40" width="100%" alt="FACIFY project illustration"/></a>
 <h3><a href="https://github.com/affaanshk/facify-architecture">02 / FACIFY</a></h3>
 <p>Multi-tenant facial-recognition attendance platform deployed on AWS and tested across two institutional environments involving 627+ students. This public repository is an architecture showcase, not the application source or biometric data.</p>
 <sub>Python · Computer Vision · AWS · Backend Systems</sub>
@@ -77,7 +77,7 @@ Icons provide quick visual recognition; the labels underneath make every technol
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/affaanshk/SocialMediaPlatform-SpringBoot"><img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/SocialMedia_Thumnail.png" width="100%" alt="Social Media Platform project illustration"/></a>
+<a href="https://github.com/affaanshk/SocialMediaPlatform-SpringBoot"><img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/SocialMedia_Thumnail.png?v=7a87a0860e" width="100%" alt="Social Media Platform project illustration"/></a>
 <h3><a href="https://github.com/affaanshk/SocialMediaPlatform-SpringBoot">03 / Social Media Platform</a></h3>
 <p>Academic full-stack prototype featuring user profiles, posts, nested comments, follow relationships and popular-post ranking, with a Spring Boot REST backend and Next.js/TypeScript frontend. A deeper security review and rebuild are planned.</p>
 <sub>Java · Spring Boot · REST APIs · Next.js · TypeScript</sub>
