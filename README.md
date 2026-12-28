@@ -83,7 +83,7 @@ Icons provide quick visual recognition; the labels underneath make every technol
 <sub>Java · Spring Boot · REST APIs · Next.js · TypeScript</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/affaanshk/BCR-Research"><img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/Breast Cancer Research_Thumnail.png" width="100%" alt="Breast Cancer Research project illustration"/></a>
+<a href="https://github.com/affaanshk/BCR-Research"><img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/Breast%20Cancer%20Research_Thumnail.png?v=98a43ff441" width="100%" alt="Breast Cancer Research project illustration"/></a>
 <h3><a href="https://github.com/affaanshk/BCR-Research">04 / Breast Cancer Research</a></h3>
 <p>Medical-imaging research portfolio covering mammography preprocessing, U-Net with a ResNet18 encoder for pectoral segmentation, and experimental Vision Transformer-based classification.</p>
 <sub>Python · PyTorch · OpenCV · U-Net · Vision Transformers</sub>
