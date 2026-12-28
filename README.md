@@ -1,12 +1,18 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/AffaanGithub_Banner.png" width="100%" alt="Emerald engineering network banner"/>
-  <h1>Affaan Shaikh</h1>
-  <p><strong>Engineering reliable services and practical intelligent applications.</strong></p>
-  <a href="https://www.linkedin.com/in/affaan-shk"><img src="https://img.shields.io/badge/LINKEDIN-0B1715?style=for-the-badge&logo=linkedin&logoColor=54E6B4" alt="LinkedIn"/></a>
-  <a href="mailto:affaanshaikh6@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1715?style=for-the-badge&logo=gmail&logoColor=54E6B4" alt="Email"/></a>
-  <a href="https://github.com/affaanshk"><img src="https://img.shields.io/badge/GITHUB-0B1715?style=for-the-badge&logo=github&logoColor=54E6B4" alt="GitHub"/></a>
-</div>
 
+  <p>
+    <img src="https://img.shields.io/badge/B.Tech-IT-0B1715?style=flat-square&labelColor=0B1715&color=54E6B4" alt="B.Tech IT"/>
+    <img src="https://img.shields.io/badge/Focus-Software%20Engineering-0B1715?style=flat-square&labelColor=0B1715&color=54E6B4" alt="Software Engineering"/>
+    <img src="https://img.shields.io/badge/Backend%20%26%20Cloud-Systems-0B1715?style=flat-square&labelColor=0B1715&color=54E6B4" alt="Backend and Cloud"/>
+    <img src="https://img.shields.io/badge/Applied-AI%2FML-0B1715?style=flat-square&labelColor=0B1715&color=54E6B4" alt="Applied AI and ML"/>
+  </p>
+  <p>
+    <a href="https://www.linkedin.com/in/affaan-shk"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1715?style=flat-square&logo=linkedin&logoColor=54E6B4" alt="Connect on LinkedIn"/></a>
+    <a href="mailto:affaanshaikh6@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0B1715?style=flat-square&logo=gmail&logoColor=54E6B4" alt="Email"/></a>
+    <a href="https://github.com/affaanshk"><img src="https://img.shields.io/badge/GitHub-Repositories-0B1715?style=flat-square&logo=github&logoColor=54E6B4" alt="GitHub repositories"/></a>
+  </p>
+</div>
 ---
 
 ## ◈ About
