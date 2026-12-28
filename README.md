@@ -1,8 +1,7 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/affaanshk/affaanshk/main/assets/AffaanGithub_Banner.png" width="100%" alt="Emerald engineering network banner"/>
   <h1>Affaan Shaikh</h1>
-  <h3>Software Engineering · Backend & Cloud · Applied AI/ML</h3>
-  <p>Designing dependable software systems and intelligent applications.</p>
+  <p><strong>Engineering reliable services and practical intelligent applications.</strong></p>
   <a href="https://www.linkedin.com/in/affaan-shk"><img src="https://img.shields.io/badge/LINKEDIN-0B1715?style=for-the-badge&logo=linkedin&logoColor=54E6B4" alt="LinkedIn"/></a>
   <a href="mailto:affaanshaikh6@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1715?style=for-the-badge&logo=gmail&logoColor=54E6B4" alt="Email"/></a>
   <a href="https://github.com/affaanshk"><img src="https://img.shields.io/badge/GITHUB-0B1715?style=for-the-badge&logo=github&logoColor=54E6B4" alt="GitHub"/></a>
@@ -14,11 +13,12 @@
 
 I'm a final-year **B.Tech Information Technology** student at Bharati Vidyapeeth, with a completed minor in **Artificial Intelligence & Data Science**.
 
-My primary focus is backend and software engineering, cloud-oriented application design, and applied AI/ML. I enjoy understanding systems beneath the surface: API boundaries, persistence, asynchronous processing, infrastructure, and model behaviour.
+I approach engineering by looking beyond individual features: how services communicate, how data is modelled and persisted, how background work is handled, and how applications behave when deployed. Alongside backend and cloud development, I explore computer vision and NLP through applied projects and research.
 
-- Building backend services and full-stack applications.
-- Exploring distributed workflows, cloud infrastructure and automation.
-- Applying computer vision and NLP to research and practical problems.
+My work and learning currently span:
+- **Backend engineering:** API design, application architecture, data modelling and integration.
+- **Cloud systems:** asynchronous processing, infrastructure automation and deployment on AWS.
+- **Applied AI/ML:** medical-image analysis, computer vision, NLP and model experimentation.
 
 ## ◈ Tech stack
 
